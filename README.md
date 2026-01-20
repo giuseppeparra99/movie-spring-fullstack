@@ -26,7 +26,7 @@ cd backend
 ./mvnw spring-boot:run
 ```
 
-# 2) Frontend (React)
+### 2) Frontend (React)
 ```bash
 cd frontend
 npm install
